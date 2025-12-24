@@ -1,0 +1,25 @@
+﻿@using FiorelloMVC.ViewModels
+@model List<Slider>
+
+<section id="slider">
+            <div class="owl-carousel slider">
+                @foreach (var slider in Model)
+                {
+
+                    <div> <img src="~/@slider.Image" alt=""> </div>
+                }
+            </div>
+            <div class="container context pl-lg-5 ml-lg-3">
+                <div class="row">
+                    <div class="col-lg-5">
+                        <div class="text">
+                            <h1>Hasbulla</h1>
+                            <p class="text-black-50 d-none d-sm-block">Magomedov</p>
+                        </div>
+                        <div class="img">
+                            <img src="img/h2-sign-img.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>

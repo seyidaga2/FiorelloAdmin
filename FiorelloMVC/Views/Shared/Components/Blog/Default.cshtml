@@ -1,0 +1,39 @@
+﻿@model IEnumerable<Blog>
+
+<section id="blog">
+    <div class="container">
+        <div class="row py-5">
+            <div class="offset-lg-3 col-lg-6">
+                <div class="section-title">
+                    <h1>From our Blog</h1>
+                    <p class="text-black-50">
+                        A perfect blend of creativity, energy, communication, happiness and
+                        love. Let us arrange
+                        a smile for you.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="row pb-5">
+            @for (int i = 0; i < 3; i++)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="item">
+                        <div class="img position-relative">
+                            <a asp-controller="Blog" asp-action="Details" asp-route-id="@Model.ElementAt(i).Id"><img src="~/@Model.ElementAt(i).Images.FirstOrDefault().Image" class="img-fluid" alt=""></a>
+                            <div class="date rounded bg-light position-absolute py-1 px-2">
+                                <span>@Model.ElementAt(i).CreatedDate.ToString("MM/dd/yyyy")</span>
+                            </div>
+                        </div>
+
+                        <div class="text mt-3 text-center px-5">
+                            <h5>@Model.ElementAt(i).Title</h5>
+                            <p class="text-black-50">@Model.ElementAt(i).Description</p>
+                        </div>
+                    </div>
+                </div>
+            }
+
+        </div>
+    </div>
+</section>

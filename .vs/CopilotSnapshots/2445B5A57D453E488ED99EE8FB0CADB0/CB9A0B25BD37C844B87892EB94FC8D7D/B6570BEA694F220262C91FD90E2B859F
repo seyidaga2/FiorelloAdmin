@@ -1,0 +1,32 @@
+﻿using FiorelloMVC.Services.Interfaces;
+using Microsoft.AspNetCore.Mvc;
+
+namespace FiorelloMVC.Controllers
+{
+    public class BlogController : Controller
+    {
+        private readonly IBlogService _blogService;
+        private readonly IBlogImagesService _blogImagesService;
+
+        public BlogController(IBlogService blogService, IBlogImagesService blogImagesService)
+        {
+            _blogService = blogService;
+            _blogImagesService = blogImagesService;
+        }
+        
+        public IActionResult Index()
+        {
+
+
+            return View();
+        }
+
+        public async Task<IActionResult> Details(int id)
+        {
+            var blog = await _blogService.GetByIdAsync(id);
+            if (blog == null) return NotFound();
+
+            return View(blog);
+        }
+    }
+}

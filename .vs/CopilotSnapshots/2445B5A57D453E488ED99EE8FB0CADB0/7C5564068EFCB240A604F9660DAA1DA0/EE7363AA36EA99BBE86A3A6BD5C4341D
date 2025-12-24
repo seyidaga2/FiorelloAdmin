@@ -1,0 +1,65 @@
+﻿using System.Diagnostics;
+using FiorelloMVC.Data;
+using FiorelloMVC.Models;
+using FiorelloMVC.ViewModels;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using FiorelloMVC.Services;
+
+namespace FiorelloMVC.Controllers
+{
+    public class HomeController : Controller
+    {
+        private readonly ILogger<HomeController> _logger;
+
+        private readonly ISliderService _sliderService;
+        private readonly ISliderInfoService _sliderInfoService;
+        private readonly IBlogService _blogService;
+        private readonly IBlogImagesService _blogImagesService;
+
+        public HomeController(
+            ILogger<HomeController> logger,
+            ISliderService sliderService,
+            ISliderInfoService sliderInfoService,
+            IBlogService blogService,
+            IBlogImagesService blogImagesService)
+        {
+            _logger = logger;
+            _sliderService = sliderService;
+            _sliderInfoService = sliderInfoService;
+            _blogService = blogService;
+            _blogImagesService = blogImagesService;
+        }
+
+        public async Task<IActionResult> Index()
+        {
+            var sliders = await _sliderService.GetAllAsync();
+            var sliderInfo = await _sliderInfoService.GetAllAsync();
+
+            var blogs = await _blogService.GetAllAsync();
+            var blogImages = await _blogImagesService.GetAllAsync();
+
+            HomeVM model = new HomeVM()
+            {
+                Sliders = sliders,
+                SliderInfo = sliderInfo.FirstOrDefault(),
+                Blogs = blogs,
+                BlogImages = blogImages
+            };
+
+            return View(model);
+        }
+
+
+        public IActionResult Shop()
+        {
+            return View();
+        }
+
+        [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
+        public IActionResult Error()
+        {
+            return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+        }
+    }
+}
