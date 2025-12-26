@@ -99,10 +99,6 @@
       "RelativeMoniker": "D:0:0:{13C9D780-C4E4-4B25-8E40-2E991959D4F0}|FiorelloMVC\\FiorelloMVC.csproj|solutionrelative:fiorellomvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Migrations\\20251226055122_productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FiorelloMVC\\Migrations\\20251226055122_productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{13C9D780-C4E4-4B25-8E40-2E991959D4F0}|FiorelloMVC\\FiorelloMVC.csproj|c:\\users\\seyid\\onedrive\\desktop\\fiorellomvc\\fiorellomvc\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{13C9D780-C4E4-4B25-8E40-2E991959D4F0}|FiorelloMVC\\FiorelloMVC.csproj|solutionrelative:fiorellomvc\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -181,6 +177,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{13C9D780-C4E4-4B25-8E40-2E991959D4F0}|FiorelloMVC\\FiorelloMVC.csproj|c:\\users\\seyid\\onedrive\\desktop\\fiorellomvc\\fiorellomvc\\models\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{13C9D780-C4E4-4B25-8E40-2E991959D4F0}|FiorelloMVC\\FiorelloMVC.csproj|solutionrelative:fiorellomvc\\models\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13C9D780-C4E4-4B25-8E40-2E991959D4F0}|FiorelloMVC\\FiorelloMVC.csproj|c:\\users\\seyid\\onedrive\\desktop\\fiorellomvc\\fiorellomvc\\migrations\\20251226055122_productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13C9D780-C4E4-4B25-8E40-2E991959D4F0}|FiorelloMVC\\FiorelloMVC.csproj|solutionrelative:fiorellomvc\\migrations\\20251226055122_productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -214,8 +214,7 @@
               "RelativeToolTip": "FiorelloMVC\\Views\\Product\\Details.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-26T07:25:59.185Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T07:25:59.185Z"
             },
             {
               "$type": "Document",
@@ -227,8 +226,7 @@
               "RelativeToolTip": "FiorelloMVC\\Controllers\\ProductController.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T07:19:30.224Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T07:19:30.224Z"
             },
             {
               "$type": "Document",
@@ -240,8 +238,7 @@
               "RelativeToolTip": "FiorelloMVC\\ViewModels\\ProductDetailVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T07:19:25.757Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T07:19:25.757Z"
             },
             {
               "$type": "Document",
@@ -253,8 +250,7 @@
               "RelativeToolTip": "FiorelloMVC\\Views\\Shared\\Components\\Product\\Default.cshtml",
               "ViewState": "AgIAACcAAAAAAAAAAAAAADYAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-24T07:06:15.723Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-24T07:06:15.723Z"
             },
             {
               "$type": "Document",
@@ -266,8 +262,7 @@
               "RelativeToolTip": "FiorelloMVC\\Services\\ProductService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T06:00:46.429Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T06:00:46.429Z"
             },
             {
               "$type": "Document",
@@ -277,7 +272,7 @@
               "RelativeDocumentMoniker": "FiorelloMVC\\Views\\Shared\\_Layout.cshtml",
               "ToolTip": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "FiorelloMVC\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUBAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-12-24T07:03:10.483Z",
               "EditorCaption": ""
@@ -292,8 +287,7 @@
               "RelativeToolTip": "FiorelloMVC\\Services\\Interfaces\\IProductService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T05:59:14.985Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T05:59:14.985Z"
             },
             {
               "$type": "Document",
@@ -305,8 +299,7 @@
               "RelativeToolTip": "FiorelloMVC\\ViewModels\\ProductVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T06:36:30.174Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T06:36:30.174Z"
             },
             {
               "$type": "Document",
@@ -318,8 +311,7 @@
               "RelativeToolTip": "FiorelloMVC\\Models\\Category.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T05:47:25.63Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T05:47:25.63Z"
             },
             {
               "$type": "Document",
@@ -331,8 +323,7 @@
               "RelativeToolTip": "FiorelloMVC\\ViewModels\\CategoryVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T06:46:16.178Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T06:46:16.178Z"
             },
             {
               "$type": "Document",
@@ -344,8 +335,7 @@
               "RelativeToolTip": "FiorelloMVC\\ViewComponents\\ProductViewComponent.cs",
               "ViewState": "AgIAABwAAAAAAAAAAAAswCQAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-24T05:58:57.057Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-24T05:58:57.057Z"
             },
             {
               "$type": "Document",
@@ -357,8 +347,7 @@
               "RelativeToolTip": "FiorelloMVC\\Services\\CategoryService.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T06:00:51.516Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T06:00:51.516Z"
             },
             {
               "$type": "Document",
@@ -370,8 +359,7 @@
               "RelativeToolTip": "FiorelloMVC\\Models\\ProductImage.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T05:47:44.419Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T05:47:44.419Z"
             },
             {
               "$type": "Document",
@@ -383,8 +371,7 @@
               "RelativeToolTip": "FiorelloMVC\\Models\\Product.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T05:48:23.079Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T05:48:23.079Z"
             },
             {
               "$type": "Document",
@@ -396,8 +383,7 @@
               "RelativeToolTip": "FiorelloMVC\\Services\\Interfaces\\ICategoryService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T05:59:20.438Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T05:59:20.438Z"
             },
             {
               "$type": "Document",
@@ -409,8 +395,7 @@
               "RelativeToolTip": "FiorelloMVC\\ViewModels\\HomeVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-24T06:05:26.426Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-24T06:05:26.426Z"
             },
             {
               "$type": "Document",
@@ -422,8 +407,7 @@
               "RelativeToolTip": "FiorelloMVC\\Services\\ExpertService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-24T06:19:44.858Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-24T06:19:44.858Z"
             },
             {
               "$type": "Document",
@@ -435,8 +419,7 @@
               "RelativeToolTip": "FiorelloMVC\\Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAGEAAABdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-24T05:58:49.626Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-24T05:58:49.626Z"
             },
             {
               "$type": "Document",
@@ -448,8 +431,7 @@
               "RelativeToolTip": "FiorelloMVC\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAB4AAAAAAAAAAAAAACoAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-24T05:53:30.141Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-24T05:53:30.141Z"
             },
             {
               "$type": "Document",
@@ -461,8 +443,7 @@
               "RelativeToolTip": "FiorelloMVC\\Services\\SliderService.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T06:40:25.742Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T06:40:25.742Z"
             },
             {
               "$type": "Document",
@@ -474,8 +455,7 @@
               "RelativeToolTip": "FiorelloMVC\\Services\\BlogService.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T06:01:46.505Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T06:01:46.505Z"
             },
             {
               "$type": "Document",
@@ -487,8 +467,7 @@
               "RelativeToolTip": "FiorelloMVC\\Services\\SliderInfoService.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-24T06:19:58.383Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-24T06:19:58.383Z"
             },
             {
               "$type": "Document",
@@ -500,8 +479,7 @@
               "RelativeToolTip": "FiorelloMVC\\ViewModels\\BlogVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T06:35:05.825Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T06:35:05.825Z"
             },
             {
               "$type": "Document",
@@ -513,12 +491,11 @@
               "RelativeToolTip": "FiorelloMVC\\Program.cs",
               "ViewState": "AgIAABMAAAAAAAAAAAAQwBoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T06:06:16.963Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T06:06:16.963Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 44,
               "Title": "20251226055122_productcategory.cs",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Migrations\\20251226055122_productcategory.cs",
               "RelativeDocumentMoniker": "FiorelloMVC\\Migrations\\20251226055122_productcategory.cs",
@@ -526,12 +503,11 @@
               "RelativeToolTip": "FiorelloMVC\\Migrations\\20251226055122_productcategory.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T05:51:22.617Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T05:51:22.617Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 24,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "FiorelloMVC\\Data\\AppDbContext.cs",
@@ -539,12 +515,11 @@
               "RelativeToolTip": "FiorelloMVC\\Data\\AppDbContext.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAAwA0AAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T05:50:23.268Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T05:50:23.268Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 25,
               "Title": "IBlogImagesService.cs",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Services\\Interfaces\\IBlogImagesService.cs",
               "RelativeDocumentMoniker": "FiorelloMVC\\Services\\Interfaces\\IBlogImagesService.cs",
@@ -552,12 +527,11 @@
               "RelativeToolTip": "FiorelloMVC\\Services\\Interfaces\\IBlogImagesService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-24T12:01:35.108Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-24T12:01:35.108Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 27,
               "Title": "Default.cshtml",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Views\\Shared\\Components\\Social\\Default.cshtml",
               "RelativeDocumentMoniker": "FiorelloMVC\\Views\\Shared\\Components\\Social\\Default.cshtml",
@@ -569,7 +543,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 28,
               "Title": "Default.cshtml",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Views\\Shared\\Components\\Say\\Default.cshtml",
               "RelativeDocumentMoniker": "FiorelloMVC\\Views\\Shared\\Components\\Say\\Default.cshtml",
@@ -581,7 +555,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 33,
               "Title": "SayViewComponent.cs",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\ViewComponents\\SayViewComponent.cs",
               "RelativeDocumentMoniker": "FiorelloMVC\\ViewComponents\\SayViewComponent.cs",
@@ -593,7 +567,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 32,
               "Title": "SliderViewComponent.cs",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\ViewComponents\\SliderViewComponent.cs",
               "RelativeDocumentMoniker": "FiorelloMVC\\ViewComponents\\SliderViewComponent.cs",
@@ -605,7 +579,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 26,
               "Title": "IBlogService.cs",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Services\\Interfaces\\IBlogService.cs",
               "RelativeDocumentMoniker": "FiorelloMVC\\Services\\Interfaces\\IBlogService.cs",
@@ -617,7 +591,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 31,
               "Title": "SocialViewComponent.cs",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\ViewComponents\\SocialViewComponent.cs",
               "RelativeDocumentMoniker": "FiorelloMVC\\ViewComponents\\SocialViewComponent.cs",
@@ -629,7 +603,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 30,
               "Title": "SubscribeViewComponent.cs",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\ViewComponents\\SubscribeViewComponent.cs",
               "RelativeDocumentMoniker": "FiorelloMVC\\ViewComponents\\SubscribeViewComponent.cs",
@@ -641,7 +615,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 29,
               "Title": "AboutViewComponent.cs",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\ViewComponents\\AboutViewComponent.cs",
               "RelativeDocumentMoniker": "FiorelloMVC\\ViewComponents\\AboutViewComponent.cs",
@@ -653,7 +627,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 34,
               "Title": "Default.cshtml",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Views\\Shared\\Components\\Subscribe\\Default.cshtml",
               "RelativeDocumentMoniker": "FiorelloMVC\\Views\\Shared\\Components\\Subscribe\\Default.cshtml",
@@ -665,7 +639,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 35,
               "Title": "ExpertViewComponent.cs",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\ViewComponents\\ExpertViewComponent.cs",
               "RelativeDocumentMoniker": "FiorelloMVC\\ViewComponents\\ExpertViewComponent.cs",
@@ -677,7 +651,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 36,
               "Title": "Default.cshtml",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Views\\Shared\\Components\\About\\Default.cshtml",
               "RelativeDocumentMoniker": "FiorelloMVC\\Views\\Shared\\Components\\About\\Default.cshtml",
@@ -689,7 +663,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 37,
               "Title": "BlogViewComponent.cs",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\ViewComponents\\BlogViewComponent.cs",
               "RelativeDocumentMoniker": "FiorelloMVC\\ViewComponents\\BlogViewComponent.cs",
@@ -701,7 +675,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 38,
               "Title": "Default.cshtml",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Views\\Shared\\Components\\Slider\\Default.cshtml",
               "RelativeDocumentMoniker": "FiorelloMVC\\Views\\Shared\\Components\\Slider\\Default.cshtml",
@@ -713,7 +687,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 39,
               "Title": "Default.cshtml",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Views\\Shared\\Components\\Blog\\Default.cshtml",
               "RelativeDocumentMoniker": "FiorelloMVC\\Views\\Shared\\Components\\Blog\\Default.cshtml",
@@ -725,7 +699,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 40,
               "Title": "Default.cshtml",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Views\\Shared\\Components\\Expert\\Default.cshtml",
               "RelativeDocumentMoniker": "FiorelloMVC\\Views\\Shared\\Components\\Expert\\Default.cshtml",
@@ -737,7 +711,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 41,
               "Title": "SliderInfo.cs",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Models\\SliderInfo.cs",
               "RelativeDocumentMoniker": "FiorelloMVC\\Models\\SliderInfo.cs",
@@ -749,7 +723,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 42,
               "Title": "Slider.cs",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Models\\Slider.cs",
               "RelativeDocumentMoniker": "FiorelloMVC\\Models\\Slider.cs",
@@ -761,7 +735,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 43,
               "Title": "Blog.cs",
               "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\FiorelloMVC\\FiorelloMVC\\Models\\Blog.cs",
               "RelativeDocumentMoniker": "FiorelloMVC\\Models\\Blog.cs",
