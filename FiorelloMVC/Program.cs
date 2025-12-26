@@ -22,6 +22,8 @@ namespace FiorelloMVC
             builder.Services.AddScoped<IBlogService, BlogService>();
             builder.Services.AddScoped<IBlogImagesService, BlogImagesService>();
             builder.Services.AddScoped<IExpertService, ExpertService>();
+            builder.Services.AddScoped<IProductService,ProductService>();
+            builder.Services.AddScoped<ICategoryService, CategoryService>();
 
             var app = builder.Build();
 

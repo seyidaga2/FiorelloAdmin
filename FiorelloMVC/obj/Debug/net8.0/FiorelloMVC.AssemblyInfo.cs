@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FiorelloMVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4e74b51a36f47c5b4d79c4eb6b97c91d44a29dce")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+338cc5602790c335da489272f62f74ed62cc85b3")]
 [assembly: System.Reflection.AssemblyProductAttribute("FiorelloMVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FiorelloMVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

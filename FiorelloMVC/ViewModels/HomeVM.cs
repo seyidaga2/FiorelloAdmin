@@ -9,5 +9,7 @@ namespace FiorelloMVC.ViewModels
 
         public IEnumerable<BlogImages> BlogImages { get; set; }
 
+        
+
     }
 }
