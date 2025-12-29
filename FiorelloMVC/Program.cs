@@ -2,6 +2,8 @@ using FiorelloMVC.Data;
 using Microsoft.EntityFrameworkCore;
 using FiorelloMVC.Services;
 using FiorelloMVC.Services.Interfaces;
+using FiorelloMVC.Areas.Services.Interfaces;
+using FiorelloMVC.Areas.Services;
 
 namespace FiorelloMVC
 {
@@ -22,9 +24,11 @@ namespace FiorelloMVC
             builder.Services.AddScoped<IBlogService, BlogService>();
             builder.Services.AddScoped<IBlogImagesService, BlogImagesService>();
             builder.Services.AddScoped<IExpertService, ExpertService>();
-            builder.Services.AddScoped<IProductService,ProductService>();
+            builder.Services.AddScoped<IProductService, ProductService>();
             builder.Services.AddScoped<ICategoryService, CategoryService>();
-
+            builder.Services.AddScoped<IDashboardService, DashboardService>();
+            //builder.Services.AddScoped<FiorelloMVC.Areas.Services.Interfaces.IProductService, FiorelloMVC.Areas.Services.ProductService>();
+            //builder.Services.AddScoped<FiorelloMVC.Areas.Services.Interfaces.ICategoryService, FiorelloMVC.Areas.Services.CategoryService>();
             var app = builder.Build();
 
             // Configure the HTTP request pipeline.
@@ -43,8 +47,14 @@ namespace FiorelloMVC
             app.UseAuthorization();
 
             app.MapControllerRoute(
+                 name: "areas",
+                 pattern: "{area:exists}/{controller=Admin}/{action=Product}/{id?}"
+             );
+
+            app.MapControllerRoute(
                 name: "default",
                 pattern: "{controller=Home}/{action=Index}/{id?}");
+
 
             app.Run();
         }
