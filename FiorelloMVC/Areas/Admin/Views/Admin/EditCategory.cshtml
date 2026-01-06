@@ -1,0 +1,33 @@
+@model FiorelloMVC.ViewModels.CategoryVM
+
+@{
+    Layout = "_AdminLayout";
+}
+
+<div class="app-main__outer">
+    <div class="app-main__inner">
+        <div class="row">
+            <div class="col-6">
+                <div class="main-card mb-3 card">
+                    <div class="card-body">
+                        <h5 class="card-title">Edit Category</h5>
+
+                        <form asp-action="UpdateCategory" method="post">
+                            <input type="hidden" asp-for="Id" />
+                            <div class="mb-3">
+                                <label asp-for="Name" class="form-label"></label>
+                                <input asp-for="Name" class="form-control" />
+                                <span asp-validation-for="Name" class="text-danger"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Save</button>
+                            <a asp-action="Category" class="btn btn-secondary ms-2">Cancel</a>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

@@ -1,0 +1,62 @@
+﻿using FiorelloMVC.Areas.Services.Interfaces;
+using Microsoft.AspNetCore.Mvc;
+
+namespace FiorelloMVC.Areas.Admin.Controllers
+{
+    [Area("Admin")]
+    public class AdminController : Controller
+    {
+        private readonly IDashboardService _dashboardService;
+        private readonly FiorelloMVC.Services.Interfaces.ICategoryService _categoryService;
+
+        public AdminController(IDashboardService dashboardService, FiorelloMVC.Services.Interfaces.ICategoryService categoryService)
+        {
+            _dashboardService = dashboardService;
+            _categoryService = categoryService;
+        }
+
+        public async Task<IActionResult> Product()
+        {
+            var dashboard = await _dashboardService.GetAllAsync();
+            return View(dashboard);
+        }
+
+        public async Task<IActionResult> Category()
+        {
+            var dashboard = await _dashboardService.GetAllAsync();
+            return View(dashboard);
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> UpdateCategory(int id, string name)
+        {
+            try
+            {
+                await _categoryService.UpdateAsync(id, name);
+                return Json(new { success = true, message = "Category updated successfully" });
+            }
+            catch (Exception ex)
+            {
+                return Json(new { success = false, message = ex.Message });
+            }
+        }
+
+        public async Task<IActionResult> Blogs()
+        {
+            var dashboard = await _dashboardService.GetAllAsync();
+            return View(dashboard);
+        }
+
+        public async Task<IActionResult> Experts()
+        {
+            var dashboard = await _dashboardService.GetAllAsync();
+            return View(dashboard);
+        }
+
+        public async Task<IActionResult> Sliders()
+        {
+            var dashboard = await _dashboardService.GetAllAsync();
+            return View(dashboard);
+        }
+    }
+}

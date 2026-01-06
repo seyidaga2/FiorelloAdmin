@@ -1,5 +1,5 @@
-﻿@using FiorelloMVC.Areas.ViewModels
-@model DashboardVM
+﻿@using FiorelloMVC.ViewModels
+@model IEnumerable<CategoryVM>
 
 <div class="app-main__outer">
     <div class="app-main__inner">
@@ -15,16 +15,18 @@
                                     <tr>
                                         <th scope="col">Id</th>
                                         <th scope="col">Name</th>
-                                        
+                                        <th scope="col">Actions</th>
                                     </tr>
                                 </thead>
                                 <tbody>
-                                    @foreach (var item in Model.Categories)
+                                    @foreach (var item in Model)
                                     {
                                         <tr>
                                             <th scope="row">@item.Id</th>
                                             <td>@item.Name</td>
-                                            
+                                            <td>
+                                                <a asp-area="Admin" asp-controller="Admin" asp-action="EditCategory" asp-route-id="@item.Id" class="btn btn-warning btn-sm">Edit</a>
+                                            </td>
                                         </tr>
                                     }
                                 </tbody>
